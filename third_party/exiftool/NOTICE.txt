@@ -1,0 +1,7 @@
+ExifTool 13.69 (Windows 64-bit)
+https://exiftool.org
+Copyright (c) 2003-2026 Phil Harvey
+License: Artistic License 2.0 or GPL v1.0+ (https://exiftool.org/#license)
+
+exiftool.exe 与 exiftool_files 目录按原样（unmodified）分发，仅用于读写
+HEIC / HEIF / AVIF 的拍摄时间元数据。
