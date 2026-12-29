@@ -8,8 +8,6 @@
 - 目标平台：Windows 10 / 11 64 位
 - 纯离线运行，不联网
 
-> 另有 Rust 原生重写版（Win11 原生界面、单文件、启动更快）：[shiguang-yinji](https://github.com/HozBear/shiguang-yinji)
-
 ---
 
 ## 功能
