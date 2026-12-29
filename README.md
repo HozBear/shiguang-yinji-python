@@ -72,7 +72,7 @@
 
 到 [Releases](https://github.com/HozBear/shiguang-yinji-python/releases) 页面：
 
-- `时光印记.exe` — 成品程序（PyInstaller 单文件，约 118MB，已内嵌 OCR 模型与 ExifTool）
+- `ShiguangPy.exe` — 成品程序（PyInstaller 单文件，约 118MB，已内嵌 OCR 模型与 ExifTool；仓库里打包产物名为 `dist\时光印记.exe`，上传 Release 时改成 ASCII 名）
 - `ShiguangPy-source.zip` — 源码包（不含离线 wheels）
 - `ShiguangPy-wheels.zip` — 离线依赖 wheels（可选，无网络环境装依赖时用）
 
