@@ -34,5 +34,4 @@ onnxruntime、RapidOCR、piexif、tkinterdnd2 及其传递依赖）解压到临�
 - 上述二进制均**按原样分发，未做任何修改**（除文件名大小写外）。
 - ExifTool 以独立进程方式调用，与本项目代码之间属于「聚合（mere aggregation）」，
   不构成衍生作品；本项目不以 GPL 方式授权，也不限制你对上述组件单独行使权利。
-- 如果发现遗漏的第三方组件或许可文本有误，请按 [SECURITY.md](.github/SECURITY.md) 之外的方式
-  提 Issue 说明，我们会尽快补齐。
+- 如果发现遗漏的第三方组件，或许可文本有误，欢迎提 Issue 说明（安全问题请改走 [SECURITY.md](.github/SECURITY.md) 的私密通道），我们会尽快补齐。
