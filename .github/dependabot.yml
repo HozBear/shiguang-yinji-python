@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    ignore:
+      # 与打包轮子、Python 版本强绑定，升级需人工验证 OCR 精度
+      - dependency-name: "onnxruntime"
+      - dependency-name: "numpy"

@@ -1,7 +1,12 @@
 ExifTool 13.69 (Windows 64-bit)
 https://exiftool.org
 Copyright (c) 2003-2026 Phil Harvey
-License: Artistic License 2.0 or GPL v1.0+ (https://exiftool.org/#license)
 
-exiftool.exe 与 exiftool_files 目录按原样（unmodified）分发，仅用于读写
-HEIC / HEIF / AVIF 的拍摄时间元数据。
+许可：与 Perl 相同的条款（Artistic License 1.0 或 GPL v1.0 及以后版本）。
+  - Artistic License 1.0 全文：本目录 LICENSE-Artistic-1.0.txt
+  - GPL 全文：exiftool_files/LICENSE（GPLv3，随 Strawberry Perl 分发）
+  - exiftool_files 内其它第三方库的许可清单：exiftool_files/Licenses_Strawberry_Perl.zip
+
+分发说明：exiftool.exe 与 exiftool_files 目录按原样（unmodified）分发，仅用于读写
+HEIC / HEIF / AVIF 的拍摄时间元数据。本项目以独立进程方式调用 exiftool.exe，
+不修改其源码，也不将其静态链接进本项目代码。

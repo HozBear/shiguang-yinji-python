@@ -7,6 +7,7 @@ Windows 桌面小工具，Python + Tkinter 编写，打包成单文件 EXE，**�
 
 - 当前版本：**v1.1.02**（Windows 10 / 11，64 位）
 - 下载：[Releases](https://github.com/HozBear/shiguang-yinji-python/releases)
+- 许可：MIT（第三方组件另附许可，见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）
 
 ---
 
@@ -173,11 +174,15 @@ MediaDateFixer/
 - **OCR**：RapidOCR 加载 `third_party/rapidocr_models` 的 PP-OCRv4 模型，识别结果按文字位置重排后再解析时间，避免把 1080P 之类的数字当日期。
 - **界面**：后台线程 + 队列驱动 UI，不卡界面；Treeview tag 实现预览红字；子类化窗口过程拦截 `WM_GETTEXT`，让任务栏显示短标题而标题栏保留版本号。
 
-## 第三方组件与许可
+## 许可
+
+本项目（Python 源码与打包脚本）以 **MIT License** 发布，见 [LICENSE](LICENSE)。
+
+随程序分发的第三方组件各自遵循其原始许可，**不受 MIT 覆盖**：
 
 | 组件 | 用途 | 许可 |
 | --- | --- | --- |
-| [ExifTool](https://exiftool.org/) 13.69 | HEIC/AVIF 写入 | Perl Artistic License / GPL |
+| [ExifTool](https://exiftool.org/) 13.69 | HEIC/AVIF 写入 | Artistic License 1.0 或 GPL v1.0+（与 Perl 相同条款） |
 | [PaddleOCR PP-OCRv4](https://github.com/PaddlePaddle/PaddleOCR) 模型 | 水印文字识别 | Apache-2.0 |
 | [RapidOCR](https://github.com/RapidAI/RapidOCR) / [onnxruntime](https://onnxruntime.ai/) | OCR 推理 | Apache-2.0 / MIT |
 | [piexif](https://github.com/hMatoba/Piexif) | JPEG EXIF 编解码 | MIT |
@@ -185,7 +190,16 @@ MediaDateFixer/
 | [OpenCV](https://opencv.org/) | 视频抽帧 | Apache-2.0 |
 | [tkinterdnd2](https://github.com/pmgagne/tkinterdnd2) | 拖拽 | MIT |
 
-分发时请保留 `third_party` 内随附的许可文件。
+完整的组件清单、分发形式与许可文本位置见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+再分发源码或 EXE 时，请一并保留 `LICENSE`、`THIRD_PARTY_NOTICES.md` 与 `third_party/` 内的许可文件。
+
+## 参与与安全
+
+- 想改代码或提 PR：见 [CONTRIBUTING.md](CONTRIBUTING.md)
+- 发现安全或数据损坏问题：**不要开公开 Issue**，走 [SECURITY.md](.github/SECURITY.md) 的私密报告通道
+
+## 已知限制
+
 
 ## 已知限制
 
